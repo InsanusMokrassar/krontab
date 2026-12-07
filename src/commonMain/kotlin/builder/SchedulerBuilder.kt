@@ -70,7 +70,7 @@ class SchedulerBuilder(
     private val offset: Minutes? = null,
     private var milliseconds: Array<Short>? = null
 ) {
-    private fun <I, T : TimeBuilder<I>> callAndReturn(
+    private fun <I : Number, T : TimeBuilder<I>> callAndReturn(
         initial: Array<I>?,
         builder: T,
         block: T.() -> Unit
