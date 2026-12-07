@@ -84,7 +84,7 @@ kotlin {
     linuxX64()
     mingwX64()
     linuxArm64()
-    wasm {
+    wasmJs {
         browser()
         nodejs()
         d8()
