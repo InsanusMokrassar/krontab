@@ -66,8 +66,9 @@ repositories {
 apply from: './dokka.gradle'
 
 kotlin {
+    jvmToolchain(17)
     jvm()
-    js(IR) {
+    js {
         browser {
             testTask {
                 useMocha {

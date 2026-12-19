@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2.1
+
+* Get back support of JDK 17
+
 ## 3.2.0
 
 * `Version`:
